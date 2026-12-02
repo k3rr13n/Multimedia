@@ -1,0 +1,20 @@
+Start testing: Dec 01 12:23 CET
+----------------------------------------------------------
+1/1 Testing: SimpleTest
+1/1 Test: SimpleTest
+Command: "/home/iut45/Etudiants/o22403490/Documents/Multimedia/C++/TDDepart/b/td"
+Directory: /home/iut45/Etudiants/o22403490/Documents/Multimedia/C++/TDDepart/b
+"SimpleTest" start time: Dec 01 12:23 CET
+Output:
+----------------------------------------------------------
+reshape
+display
+<end of output>
+Test time =   3.54 sec
+----------------------------------------------------------
+Test Passed.
+"SimpleTest" end time: Dec 01 12:23 CET
+"SimpleTest" time elapsed: 00:00:03
+----------------------------------------------------------
+
+End testing: Dec 01 12:23 CET
